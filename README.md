@@ -1,6 +1,6 @@
-# Shooters Golf — Website
+# Stakes Golf — Website
 
-Public marketing and help site for **Shooters Golf**, hosted on **GitHub Pages**.
+Public marketing and help site for **Stakes Golf**, hosted on **GitHub Pages**.
 
 **Live site:** https://fields03.github.io/ShootersGolfWebsite/
 
